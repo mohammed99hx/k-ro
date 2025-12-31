@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رسالة خاصة</title>
+<style>
+body {
+    background: linear-gradient(#ff758c, #ff7eb3);
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 350px;
+    text-align: center;
+}
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+button {
+    margin-top: 15px;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    background: #ff5e8e;
+    color: white;
+    font-size: 16px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h2>🔒 كلمة السر</h2>
+    <input type="password" id="pass" placeholder="اكتبي كلمة السر">
+    <button onclick="check()">دخول</button>
+</div>
+
+<script>
+function check(){
+    if(document.getElementById("pass").value === "KOKO"){
+        window.location.href = "name.html";
+    } else {
+        alert("كلمة السر غلط ❤️");
+    }
+}
+</script>
+
+</body>
+</html>
